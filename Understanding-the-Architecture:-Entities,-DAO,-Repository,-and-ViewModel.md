@@ -1,6 +1,5 @@
 <html>
 <body>
-<h1>🧠 Understanding the Architecture: Entities, DAO, Repository, and ViewModel</h1>
 <p>This project follows a clean, modular architecture using <strong>Room</strong> for database management. The following components are key to organizing the flow of data between the database and the user interface (UI):</p>
 <hr>
 <h2>🧩 Layer Responsibilities</h2>
